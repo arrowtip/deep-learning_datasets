@@ -1,0 +1,27 @@
+{
+ "episode_000000.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000001.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000002.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000003.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000004.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ }
+}
