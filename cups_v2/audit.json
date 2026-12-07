@@ -4,7 +4,7 @@
   "episode_000000.hdf5": {
    "key": [
     1560409,
-    1796399910.093841
+    1795976209.0
    ],
    "audit": {
     "file": "episode_000000.hdf5",
@@ -87,7 +87,7 @@
   "episode_000001.hdf5": {
    "key": [
     1145567,
-    1796399910.096841
+    1795976237.0
    ],
    "audit": {
     "file": "episode_000001.hdf5",
@@ -170,7 +170,7 @@
   "episode_000002.hdf5": {
    "key": [
     1064316,
-    1796399910.099841
+    1795976281.0
    ],
    "audit": {
     "file": "episode_000002.hdf5",
@@ -253,7 +253,7 @@
   "episode_000003.hdf5": {
    "key": [
     968656,
-    1796399910.1018412
+    1795976305.0
    ],
    "audit": {
     "file": "episode_000003.hdf5",
@@ -336,7 +336,7 @@
   "episode_000004.hdf5": {
    "key": [
     963432,
-    1796399910.103841
+    1795976324.0
    ],
    "audit": {
     "file": "episode_000004.hdf5",
@@ -419,7 +419,7 @@
   "episode_000005.hdf5": {
    "key": [
     1120527,
-    1796399910.106841
+    1795976417.0
    ],
    "audit": {
     "file": "episode_000005.hdf5",
@@ -502,7 +502,7 @@
   "episode_000006.hdf5": {
    "key": [
     1017587,
-    1796399910.109841
+    1795976437.0
    ],
    "audit": {
     "file": "episode_000006.hdf5",
@@ -585,7 +585,7 @@
   "episode_000007.hdf5": {
    "key": [
     1082021,
-    1796399910.1128411
+    1795976456.0
    ],
    "audit": {
     "file": "episode_000007.hdf5",
@@ -668,7 +668,7 @@
   "episode_000008.hdf5": {
    "key": [
     1072739,
-    1796399910.1148412
+    1795976479.0
    ],
    "audit": {
     "file": "episode_000008.hdf5",
@@ -751,7 +751,7 @@
   "episode_000009.hdf5": {
    "key": [
     913387,
-    1796399910.1178412
+    1795976505.0
    ],
    "audit": {
     "file": "episode_000009.hdf5",
@@ -834,7 +834,7 @@
   "episode_000010.hdf5": {
    "key": [
     965655,
-    1796399910.119841
+    1795976524.0
    ],
    "audit": {
     "file": "episode_000010.hdf5",
@@ -917,7 +917,7 @@
   "episode_000011.hdf5": {
    "key": [
     954187,
-    1796399910.1218412
+    1795976542.0
    ],
    "audit": {
     "file": "episode_000011.hdf5",
@@ -1000,7 +1000,7 @@
   "episode_000012.hdf5": {
    "key": [
     1710200,
-    1796399910.1268413
+    1795976572.0
    ],
    "audit": {
     "file": "episode_000012.hdf5",
@@ -1083,7 +1083,7 @@
   "episode_000013.hdf5": {
    "key": [
     977628,
-    1796399910.1298413
+    1795976594.0
    ],
    "audit": {
     "file": "episode_000013.hdf5",
@@ -1166,7 +1166,7 @@
   "episode_000014.hdf5": {
    "key": [
     1115797,
-    1796399910.1328413
+    1795976618.0
    ],
    "audit": {
     "file": "episode_000014.hdf5",
@@ -1249,7 +1249,7 @@
   "episode_000015.hdf5": {
    "key": [
     1150683,
-    1796399910.1358414
+    1795976638.0
    ],
    "audit": {
     "file": "episode_000015.hdf5",
@@ -1332,7 +1332,7 @@
   "episode_000016.hdf5": {
    "key": [
     1022478,
-    1796399910.1378412
+    1795976672.0
    ],
    "audit": {
     "file": "episode_000016.hdf5",
@@ -1415,7 +1415,7 @@
   "episode_000017.hdf5": {
    "key": [
     911486,
-    1796399910.1408412
+    1795976695.0
    ],
    "audit": {
     "file": "episode_000017.hdf5",
@@ -1498,7 +1498,7 @@
   "episode_000018.hdf5": {
    "key": [
     1259130,
-    1796399910.1438413
+    1795976717.0
    ],
    "audit": {
     "file": "episode_000018.hdf5",
@@ -1581,7 +1581,7 @@
   "episode_000019.hdf5": {
    "key": [
     1326365,
-    1796399910.1468413
+    1795976743.0
    ],
    "audit": {
     "file": "episode_000019.hdf5",
@@ -1664,7 +1664,7 @@
   "episode_000020.hdf5": {
    "key": [
     1017037,
-    1796399910.1498413
+    1795976762.0
    ],
    "audit": {
     "file": "episode_000020.hdf5",
@@ -1747,7 +1747,7 @@
   "episode_000021.hdf5": {
    "key": [
     1250996,
-    1796399910.1528413
+    1795978847.0
    ],
    "audit": {
     "file": "episode_000021.hdf5",
@@ -1830,7 +1830,7 @@
   "episode_000022.hdf5": {
    "key": [
     1305304,
-    1796399910.1568413
+    1795978871.0
    ],
    "audit": {
     "file": "episode_000022.hdf5",
@@ -1913,7 +1913,7 @@
   "episode_000023.hdf5": {
    "key": [
     1247652,
-    1796399910.1598413
+    1795978893.0
    ],
    "audit": {
     "file": "episode_000023.hdf5",
@@ -1996,7 +1996,7 @@
   "episode_000024.hdf5": {
    "key": [
     982084,
-    1796399910.1618414
+    1795978941.0
    ],
    "audit": {
     "file": "episode_000024.hdf5",
@@ -2079,7 +2079,7 @@
   "episode_000025.hdf5": {
    "key": [
     931495,
-    1796399910.1648414
+    1795978958.0
    ],
    "audit": {
     "file": "episode_000025.hdf5",
@@ -2162,7 +2162,7 @@
   "episode_000026.hdf5": {
    "key": [
     1027400,
-    1796399910.1668413
+    1795978977.0
    ],
    "audit": {
     "file": "episode_000026.hdf5",
@@ -2245,7 +2245,7 @@
   "episode_000027.hdf5": {
    "key": [
     1023318,
-    1796399910.1698413
+    1795978995.0
    ],
    "audit": {
     "file": "episode_000027.hdf5",
@@ -2328,7 +2328,7 @@
   "episode_000028.hdf5": {
    "key": [
     943546,
-    1796399910.1718414
+    1795979011.0
    ],
    "audit": {
     "file": "episode_000028.hdf5",
@@ -2411,7 +2411,7 @@
   "episode_000029.hdf5": {
    "key": [
     1496486,
-    1796399910.1758413
+    1795979038.0
    ],
    "audit": {
     "file": "episode_000029.hdf5",
@@ -2494,7 +2494,7 @@
   "episode_000030.hdf5": {
    "key": [
     1084089,
-    1796399910.1788414
+    1795979057.0
    ],
    "audit": {
     "file": "episode_000030.hdf5",
@@ -2577,7 +2577,7 @@
   "episode_000031.hdf5": {
    "key": [
     1232023,
-    1796399910.1818414
+    1795979079.0
    ],
    "audit": {
     "file": "episode_000031.hdf5",
@@ -2660,7 +2660,7 @@
   "episode_000032.hdf5": {
    "key": [
     992708,
-    1796399910.1848414
+    1795979097.0
    ],
    "audit": {
     "file": "episode_000032.hdf5",
@@ -2743,7 +2743,7 @@
   "episode_000033.hdf5": {
    "key": [
     1074459,
-    1796399910.1868415
+    1795979116.0
    ],
    "audit": {
     "file": "episode_000033.hdf5",
@@ -2826,7 +2826,7 @@
   "episode_000034.hdf5": {
    "key": [
     965883,
-    1796399910.1898415
+    1795979133.0
    ],
    "audit": {
     "file": "episode_000034.hdf5",
@@ -2909,7 +2909,7 @@
   "episode_000035.hdf5": {
    "key": [
     917763,
-    1796399910.1918414
+    1795979150.0
    ],
    "audit": {
     "file": "episode_000035.hdf5",
@@ -2992,7 +2992,7 @@
   "episode_000036.hdf5": {
    "key": [
     945559,
-    1796399910.1938415
+    1795979166.0
    ],
    "audit": {
     "file": "episode_000036.hdf5",
@@ -3075,7 +3075,7 @@
   "episode_000037.hdf5": {
    "key": [
     1002638,
-    1796399910.1968415
+    1795979184.0
    ],
    "audit": {
     "file": "episode_000037.hdf5",
@@ -3158,7 +3158,7 @@
   "episode_000038.hdf5": {
    "key": [
     1110264,
-    1796399910.1998415
+    1795979208.0
    ],
    "audit": {
     "file": "episode_000038.hdf5",
@@ -3247,7 +3247,7 @@
   "episode_000039.hdf5": {
    "key": [
     1011843,
-    1796399910.2018416
+    1795979226.0
    ],
    "audit": {
     "file": "episode_000039.hdf5",
@@ -3330,7 +3330,7 @@
   "episode_000040.hdf5": {
    "key": [
     975873,
-    1796399910.2048416
+    1795979243.0
    ],
    "audit": {
     "file": "episode_000040.hdf5",
@@ -3413,7 +3413,7 @@
   "episode_000041.hdf5": {
    "key": [
     1011107,
-    1796399910.2068415
+    1795979260.0
    ],
    "audit": {
     "file": "episode_000041.hdf5",
@@ -3496,7 +3496,7 @@
   "episode_000042.hdf5": {
    "key": [
     1157375,
-    1796399910.2098415
+    1795979296.0
    ],
    "audit": {
     "file": "episode_000042.hdf5",
@@ -3579,7 +3579,7 @@
   "episode_000043.hdf5": {
    "key": [
     870347,
-    1796399910.2128415
+    1795979311.0
    ],
    "audit": {
     "file": "episode_000043.hdf5",
@@ -3662,7 +3662,7 @@
   "episode_000044.hdf5": {
    "key": [
     1063486,
-    1796399910.2148416
+    1795979330.0
    ],
    "audit": {
     "file": "episode_000044.hdf5",
@@ -3745,7 +3745,7 @@
   "episode_000045.hdf5": {
    "key": [
     1481935,
-    1796399910.2188416
+    1795979354.0
    ],
    "audit": {
     "file": "episode_000045.hdf5",
@@ -3828,7 +3828,7 @@
   "episode_000046.hdf5": {
    "key": [
     994527,
-    1796399910.2218416
+    1795979372.0
    ],
    "audit": {
     "file": "episode_000046.hdf5",
@@ -3911,7 +3911,7 @@
   "episode_000047.hdf5": {
    "key": [
     1118573,
-    1796399910.2238417
+    1795979392.0
    ],
    "audit": {
     "file": "episode_000047.hdf5",
@@ -3994,7 +3994,7 @@
   "episode_000048.hdf5": {
    "key": [
     1425170,
-    1796399910.2278416
+    1795979416.0
    ],
    "audit": {
     "file": "episode_000048.hdf5",
@@ -4077,7 +4077,7 @@
   "episode_000049.hdf5": {
    "key": [
     911023,
-    1796399910.2298415
+    1795979433.0
    ],
    "audit": {
     "file": "episode_000049.hdf5",
@@ -4160,7 +4160,7 @@
   "episode_000050.hdf5": {
    "key": [
     927766,
-    1796399910.2328415
+    1795979454.0
    ],
    "audit": {
     "file": "episode_000050.hdf5",
@@ -4243,7 +4243,7 @@
   "episode_000051.hdf5": {
    "key": [
     1007496,
-    1796399910.2348416
+    1795979471.0
    ],
    "audit": {
     "file": "episode_000051.hdf5",
@@ -4326,7 +4326,7 @@
   "episode_000052.hdf5": {
    "key": [
     1042370,
-    1796399910.2378416
+    1795979490.0
    ],
    "audit": {
     "file": "episode_000052.hdf5",
@@ -4427,7 +4427,7 @@
   "episode_000053.hdf5": {
    "key": [
     1050245,
-    1796399910.2398417
+    1795979508.0
    ],
    "audit": {
     "file": "episode_000053.hdf5",
@@ -4510,7 +4510,7 @@
   "episode_000054.hdf5": {
    "key": [
     1016663,
-    1796399910.2428417
+    1795979526.0
    ],
    "audit": {
     "file": "episode_000054.hdf5",
@@ -4593,7 +4593,7 @@
   "episode_000055.hdf5": {
    "key": [
     1029637,
-    1796399910.2458417
+    1795979544.0
    ],
    "audit": {
     "file": "episode_000055.hdf5",
@@ -4676,7 +4676,7 @@
   "episode_000056.hdf5": {
    "key": [
     1545807,
-    1796399910.2498417
+    1795979569.0
    ],
    "audit": {
     "file": "episode_000056.hdf5",
@@ -4759,7 +4759,7 @@
   "episode_000057.hdf5": {
    "key": [
     974955,
-    1796399910.2518415
+    1795979586.0
    ],
    "audit": {
     "file": "episode_000057.hdf5",
@@ -4848,7 +4848,7 @@
   "episode_000058.hdf5": {
    "key": [
     1104114,
-    1796399910.2548416
+    1795979605.0
    ],
    "audit": {
     "file": "episode_000058.hdf5",
@@ -4931,7 +4931,7 @@
   "episode_000059.hdf5": {
    "key": [
     1010745,
-    1796399910.2578416
+    1795979622.0
    ],
    "audit": {
     "file": "episode_000059.hdf5",
@@ -5014,7 +5014,7 @@
   "episode_000060.hdf5": {
    "key": [
     982076,
-    1796399910.2598417
+    1795979639.0
    ],
    "audit": {
     "file": "episode_000060.hdf5",
@@ -5115,7 +5115,7 @@
   "episode_000061.hdf5": {
    "key": [
     1074534,
-    1796399910.2628417
+    1795979658.0
    ],
    "audit": {
     "file": "episode_000061.hdf5",
@@ -5198,7 +5198,7 @@
   "episode_000062.hdf5": {
    "key": [
     936143,
-    1796399910.2648418
+    1795979675.0
    ],
    "audit": {
     "file": "episode_000062.hdf5",
@@ -5281,7 +5281,7 @@
   "episode_000063.hdf5": {
    "key": [
     1052372,
-    1796399910.2678418
+    1795979717.0
    ],
    "audit": {
     "file": "episode_000063.hdf5",
@@ -5364,7 +5364,7 @@
   "episode_000064.hdf5": {
    "key": [
     1135363,
-    1796399910.2708418
+    1795979737.0
    ],
    "audit": {
     "file": "episode_000064.hdf5",
@@ -5447,7 +5447,7 @@
   "episode_000065.hdf5": {
    "key": [
     916595,
-    1796399910.2728417
+    1795979776.0
    ],
    "audit": {
     "file": "episode_000065.hdf5",
@@ -5530,7 +5530,7 @@
   "episode_000066.hdf5": {
    "key": [
     1381406,
-    1796399910.2768416
+    1795979799.0
    ],
    "audit": {
     "file": "episode_000066.hdf5",
@@ -5613,7 +5613,7 @@
   "episode_000067.hdf5": {
    "key": [
     916852,
-    1796399910.2788417
+    1795979831.0
    ],
    "audit": {
     "file": "episode_000067.hdf5",
@@ -5702,7 +5702,7 @@
   "episode_000068.hdf5": {
    "key": [
     919270,
-    1796399910.2808418
+    1795979846.0
    ],
    "audit": {
     "file": "episode_000068.hdf5",
@@ -5785,7 +5785,7 @@
   "episode_000069.hdf5": {
    "key": [
     912720,
-    1796399910.2828417
+    1795979862.0
    ],
    "audit": {
     "file": "episode_000069.hdf5",
@@ -5874,7 +5874,7 @@
   "episode_000070.hdf5": {
    "key": [
     1367918,
-    1796399910.2868419
+    1795979904.0
    ],
    "audit": {
     "file": "episode_000070.hdf5",
@@ -5957,7 +5957,7 @@
   "episode_000071.hdf5": {
    "key": [
     827756,
-    1796399910.2888417
+    1795979918.0
    ],
    "audit": {
     "file": "episode_000071.hdf5",
@@ -6040,7 +6040,7 @@
   "episode_000072.hdf5": {
    "key": [
     936980,
-    1796399910.2908418
+    1795979933.0
    ],
    "audit": {
     "file": "episode_000072.hdf5",
@@ -6123,7 +6123,7 @@
   "episode_000073.hdf5": {
    "key": [
     1005852,
-    1796399910.2938418
+    1795979950.0
    ],
    "audit": {
     "file": "episode_000073.hdf5",
@@ -6206,7 +6206,7 @@
   "episode_000074.hdf5": {
    "key": [
     1022125,
-    1796399910.295842
+    1795979968.0
    ],
    "audit": {
     "file": "episode_000074.hdf5",
@@ -6289,7 +6289,7 @@
   "episode_000075.hdf5": {
    "key": [
     917305,
-    1796399910.2988417
+    1795979983.0
    ],
    "audit": {
     "file": "episode_000075.hdf5",
@@ -6372,7 +6372,7 @@
   "episode_000076.hdf5": {
    "key": [
     895348,
-    1796399910.3008418
+    1795979998.0
    ],
    "audit": {
     "file": "episode_000076.hdf5",
@@ -6455,7 +6455,7 @@
   "episode_000077.hdf5": {
    "key": [
     1032233,
-    1796399910.302842
+    1795980028.0
    ],
    "audit": {
     "file": "episode_000077.hdf5",
@@ -6544,7 +6544,7 @@
   "episode_000078.hdf5": {
    "key": [
     910987,
-    1796399910.305842
+    1795980063.0
    ],
    "audit": {
     "file": "episode_000078.hdf5",
@@ -6633,7 +6633,7 @@
   "episode_000079.hdf5": {
    "key": [
     1461752,
-    1796399910.3098419
+    1795980090.0
    ],
    "audit": {
     "file": "episode_000079.hdf5",
@@ -6716,7 +6716,7 @@
   "episode_000080.hdf5": {
    "key": [
     846617,
-    1796399910.311842
+    1795980104.0
    ],
    "audit": {
     "file": "episode_000080.hdf5",
@@ -6799,7 +6799,7 @@
   "episode_000081.hdf5": {
    "key": [
     1285568,
-    1796399910.314842
+    1795980126.0
    ],
    "audit": {
     "file": "episode_000081.hdf5",
@@ -6882,7 +6882,7 @@
   "episode_000082.hdf5": {
    "key": [
     945892,
-    1796399910.3168418
+    1795980142.0
    ],
    "audit": {
     "file": "episode_000082.hdf5",
@@ -6965,7 +6965,7 @@
   "episode_000083.hdf5": {
    "key": [
     911820,
-    1796399910.318842
+    1795980157.0
    ],
    "audit": {
     "file": "episode_000083.hdf5",
@@ -7048,7 +7048,7 @@
   "episode_000084.hdf5": {
    "key": [
     971108,
-    1796399910.321842
+    1795980183.0
    ],
    "audit": {
     "file": "episode_000084.hdf5",
@@ -7131,7 +7131,7 @@
   "episode_000085.hdf5": {
    "key": [
     843114,
-    1796399910.3238418
+    1795980198.0
    ],
    "audit": {
     "file": "episode_000085.hdf5",
@@ -7214,7 +7214,7 @@
   "episode_000086.hdf5": {
    "key": [
     1020168,
-    1796399910.3268418
+    1795980216.0
    ],
    "audit": {
     "file": "episode_000086.hdf5",
@@ -7297,7 +7297,7 @@
   "episode_000087.hdf5": {
    "key": [
     1011473,
-    1796399910.328842
+    1795980233.0
    ],
    "audit": {
     "file": "episode_000087.hdf5",
@@ -7380,7 +7380,7 @@
   "episode_000088.hdf5": {
    "key": [
     990774,
-    1796399910.331842
+    1795980249.0
    ],
    "audit": {
     "file": "episode_000088.hdf5",
@@ -7463,7 +7463,7 @@
   "episode_000089.hdf5": {
    "key": [
     865661,
-    1796399910.333842
+    1795980269.0
    ],
    "audit": {
     "file": "episode_000089.hdf5",
@@ -7552,7 +7552,7 @@
   "episode_000090.hdf5": {
    "key": [
     960252,
-    1796399910.335842
+    1795980285.0
    ],
    "audit": {
     "file": "episode_000090.hdf5",
@@ -7635,7 +7635,7 @@
   "episode_000091.hdf5": {
    "key": [
     859243,
-    1796399910.337842
+    1795980300.0
    ],
    "audit": {
     "file": "episode_000091.hdf5",
@@ -7718,7 +7718,7 @@
   "episode_000092.hdf5": {
    "key": [
     944152,
-    1796399910.339842
+    1795980316.0
    ],
    "audit": {
     "file": "episode_000092.hdf5",
@@ -7801,7 +7801,7 @@
   "episode_000093.hdf5": {
    "key": [
     1023869,
-    1796399910.3428419
+    1795980334.0
    ],
    "audit": {
     "file": "episode_000093.hdf5",
@@ -7884,7 +7884,7 @@
   "episode_000094.hdf5": {
    "key": [
     1125003,
-    1796399910.345842
+    1795980354.0
    ],
    "audit": {
     "file": "episode_000094.hdf5",
@@ -7967,7 +7967,7 @@
   "episode_000095.hdf5": {
    "key": [
     750202,
-    1796399910.347842
+    1795980365.0
    ],
    "audit": {
     "file": "episode_000095.hdf5",
@@ -8050,7 +8050,7 @@
   "episode_000096.hdf5": {
    "key": [
     878321,
-    1796399910.349842
+    1795980379.0
    ],
    "audit": {
     "file": "episode_000096.hdf5",
@@ -8145,7 +8145,7 @@
   "episode_000097.hdf5": {
    "key": [
     749605,
-    1796399910.350842
+    1795980391.0
    ],
    "audit": {
     "file": "episode_000097.hdf5",
@@ -8228,7 +8228,7 @@
   "episode_000098.hdf5": {
    "key": [
     827269,
-    1796399910.352842
+    1795980404.0
    ],
    "audit": {
     "file": "episode_000098.hdf5",
@@ -8311,7 +8311,7 @@
   "episode_000099.hdf5": {
    "key": [
     1074922,
-    1796399910.355842
+    1795980423.0
    ],
    "audit": {
     "file": "episode_000099.hdf5",
@@ -8387,6 +8387,9093 @@
      "operator": "operator",
      "session": "",
      "created_at": "2026-11-29T20:27:03",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000100.hdf5": {
+   "key": [
+    586533,
+    1796654137.2547019
+   ],
+   "audit": {
+    "file": "episode_000100.hdf5",
+    "num_steps": 303,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     303
+    ],
+    "stage_times": [
+     4.68,
+     5.6
+    ],
+    "operator_runs": [
+     [
+      0,
+      303
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 108,
+      "stop": 221,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 234,
+      "stop": 235,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 280,
+      "stop": 281,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.46394004686549867,
+      0.17987453135861092,
+      1.0723606193463742e-09
+     ],
+     "red_cup": [
+      0.5941614977221471,
+      -0.12107950596480273,
+      1.422874312199258e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:35:35",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000101.hdf5": {
+   "key": [
+    577747,
+    1796654189.4813683
+   ],
+   "audit": {
+    "file": "episode_000101.hdf5",
+    "num_steps": 297,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0505050505050505,
+    "active": [
+     15,
+     297
+    ],
+    "stage_times": [
+     4.78,
+     5.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      297
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 140,
+      "stop": 230,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 239,
+      "stop": 240,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 276,
+      "stop": 277,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5071430326425044,
+      -0.10115354249818877,
+      9.264116233754471e-10
+     ],
+     "red_cup": [
+      0.6429496227567231,
+      -0.04161063602438751,
+      9.3170722284e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:36:27",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000102.hdf5": {
+   "key": [
+    682622,
+    1796654288.9946911
+   ],
+   "audit": {
+    "file": "episode_000102.hdf5",
+    "num_steps": 367,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.027247956403269713,
+    "active": [
+     10,
+     367
+    ],
+    "stage_times": [
+     6.12,
+     6.94
+    ],
+    "operator_runs": [
+     [
+      0,
+      367
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 156,
+      "stop": 293,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 306,
+      "stop": 307,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 347,
+      "stop": 348,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4815630434542507,
+      -0.09921035409680255,
+      5.728973175031023e-10
+     ],
+     "red_cup": [
+      0.567871006595688,
+      0.20954717450726082,
+      4.160841771441626e-29
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:38:07",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000103.hdf5": {
+   "key": [
+    579116,
+    1796654316.331353
+   ],
+   "audit": {
+    "file": "episode_000103.hdf5",
+    "num_steps": 297,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.01683501683501687,
+    "active": [
+     5,
+     297
+    ],
+    "stage_times": [
+     4.76,
+     5.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      297
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 113,
+      "stop": 228,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 238,
+      "stop": 239,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 276,
+      "stop": 277,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4674839450744448,
+      -0.18833031785224028,
+      2.875224813227013e-10
+     ],
+     "red_cup": [
+      0.6202908670961952,
+      -0.019016622559473617,
+      7.313416990838622e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:38:34",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000104.hdf5": {
+   "key": [
+    559447,
+    1796654343.8946805
+   ],
+   "audit": {
+    "file": "episode_000104.hdf5",
+    "num_steps": 284,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.021126760563380254,
+    "active": [
+     6,
+     284
+    ],
+    "stage_times": [
+     4.44,
+     5.26
+    ],
+    "operator_runs": [
+     [
+      0,
+      284
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 124,
+      "stop": 213,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 222,
+      "stop": 223,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 263,
+      "stop": 264,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.602402231925956,
+      0.04129866253600478,
+      3.511346692259569e-10
+     ],
+     "red_cup": [
+      0.4725338906858425,
+      0.2868373279288004,
+      1.9107051710038982e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:39:02",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000105.hdf5": {
+   "key": [
+    993144,
+    1796654398.9113333
+   ],
+   "audit": {
+    "file": "episode_000105.hdf5",
+    "num_steps": 648,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03703703703703709,
+    "active": [
+     24,
+     648
+    ],
+    "stage_times": [
+     10.72,
+     11.9
+    ],
+    "operator_runs": [
+     [
+      0,
+      648
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 345,
+      "stop": 531,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 536,
+      "stop": 537,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 595,
+      "stop": 596,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5016387235311415,
+      0.07018967188348711,
+      1.3772958718946899e-09
+     ],
+     "red_cup": [
+      0.6023844962635468,
+      -0.06016566384350982,
+      1.998745114621154e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:39:58",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000106.hdf5": {
+   "key": [
+    875641,
+    1796654415.9446619
+   ],
+   "audit": {
+    "file": "episode_000106.hdf5",
+    "num_steps": 543,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03314917127071826,
+    "active": [
+     18,
+     543
+    ],
+    "stage_times": [
+     8.72,
+     9.84
+    ],
+    "operator_runs": [
+     [
+      0,
+      543
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 224,
+      "stop": 429,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 436,
+      "stop": 437,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 492,
+      "stop": 493,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5187195029352712,
+      0.2681830519947903,
+      -3.508723438557293e-27
+     ],
+     "red_cup": [
+      0.5570359983145242,
+      0.018610838884677256,
+      2.1695181257857595e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:40:15",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000107.hdf5": {
+   "key": [
+    1029093,
+    1796654435.9346557
+   ],
+   "audit": {
+    "file": "episode_000107.hdf5",
+    "num_steps": 684,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02777777777777779,
+    "active": [
+     19,
+     684
+    ],
+    "stage_times": [
+     11.46,
+     12.66
+    ],
+    "operator_runs": [
+     [
+      0,
+      684
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 274,
+      "stop": 570,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 573,
+      "stop": 574,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 633,
+      "stop": 634,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5609264506488164,
+      0.2611461359369174,
+      9.370301094794911e-10
+     ],
+     "red_cup": [
+      0.6270712571203929,
+      -0.1715673173263219,
+      1.5440847855822072e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:40:35",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000108.hdf5": {
+   "key": [
+    919274,
+    1796654453.3046503
+   ],
+   "audit": {
+    "file": "episode_000108.hdf5",
+    "num_steps": 576,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04166666666666663,
+    "active": [
+     24,
+     576
+    ],
+    "stage_times": [
+     9.18,
+     10.48
+    ],
+    "operator_runs": [
+     [
+      0,
+      576
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 282,
+      "stop": 301,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 302,
+      "stop": 445,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 459,
+      "stop": 460,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 524,
+      "stop": 525,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5055361879765524,
+      -0.052092471846164716,
+      9.532699569747447e-10
+     ],
+     "red_cup": [
+      0.5425588734631224,
+      0.09343035018798099,
+      1.9716942347520404e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:40:53",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000109.hdf5": {
+   "key": [
+    880349,
+    1796654471.1246443
+   ],
+   "audit": {
+    "file": "episode_000109.hdf5",
+    "num_steps": 545,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.031192660550458662,
+    "active": [
+     17,
+     545
+    ],
+    "stage_times": [
+     8.82,
+     9.88
+    ],
+    "operator_runs": [
+     [
+      0,
+      545
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 180,
+      "stop": 194,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 195,
+      "stop": 430,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 441,
+      "stop": 442,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 494,
+      "stop": 495,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5054459188108331,
+      -0.1308058363933811,
+      1.0192431467283064e-09
+     ],
+     "red_cup": [
+      0.6018851976633636,
+      0.09846666044647644,
+      1.9493849996355906e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:41:10",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000110.hdf5": {
+   "key": [
+    1153667,
+    1796654493.4346366
+   ],
+   "audit": {
+    "file": "episode_000110.hdf5",
+    "num_steps": 784,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.06760204081632648,
+    "active": [
+     53,
+     784
+    ],
+    "stage_times": [
+     13.52,
+     14.66
+    ],
+    "operator_runs": [
+     [
+      0,
+      784
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 345,
+      "stop": 675,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 676,
+      "stop": 677,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 733,
+      "stop": 734,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6421492870572284,
+      0.20112062653260546,
+      9.623298096768833e-10
+     ],
+     "red_cup": [
+      0.6363247855345305,
+      -0.12536838699241695,
+      1.4123166866264341e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:41:33",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000111.hdf5": {
+   "key": [
+    1028751,
+    1796654529.954623
+   ],
+   "audit": {
+    "file": "episode_000111.hdf5",
+    "num_steps": 671,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.037257824143069995,
+    "active": [
+     25,
+     671
+    ],
+    "stage_times": [
+     11.2,
+     12.4
+    ],
+    "operator_runs": [
+     [
+      0,
+      671
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 286,
+      "stop": 293,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 294,
+      "stop": 299,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 300,
+      "stop": 519,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 520,
+      "stop": 547,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 560,
+      "stop": 561,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 620,
+      "stop": 621,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5171125154936621,
+      0.25402266105544685,
+      1.1427491636968234e-09
+     ],
+     "red_cup": [
+      0.5599925140122134,
+      -0.28525341613897737,
+      1.910249301517282e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:42:09",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000112.hdf5": {
+   "key": [
+    842337,
+    1796654546.4546165
+   ],
+   "audit": {
+    "file": "episode_000112.hdf5",
+    "num_steps": 478,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.05020920502092052,
+    "active": [
+     24,
+     478
+    ],
+    "stage_times": [
+     7.36,
+     8.54
+    ],
+    "operator_runs": [
+     [
+      0,
+      478
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 207,
+      "stop": 366,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 368,
+      "stop": 369,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 427,
+      "stop": 428,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5258480618972962,
+      0.2132474588973039,
+      1.562588999875136e-09
+     ],
+     "red_cup": [
+      0.5361597008956682,
+      0.08378703189142288,
+      2.2156403239202544e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:42:26",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000113.hdf5": {
+   "key": [
+    816033,
+    1796654560.9379442
+   ],
+   "audit": {
+    "file": "episode_000113.hdf5",
+    "num_steps": 455,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.07472527472527468,
+    "active": [
+     17,
+     438
+    ],
+    "stage_times": [
+     7.02,
+     8.08
+    ],
+    "operator_runs": [
+     [
+      0,
+      455
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 183,
+      "stop": 339,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 351,
+      "stop": 352,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 404,
+      "stop": 405,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4711078004212967,
+      -0.06796474066875048,
+      1.122035254303136e-09
+     ],
+     "red_cup": [
+      0.570658042613856,
+      0.20413746042666922,
+      1.049521313261509e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:42:40",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000114.hdf5": {
+   "key": [
+    821459,
+    1796654575.9512713
+   ],
+   "audit": {
+    "file": "episode_000114.hdf5",
+    "num_steps": 463,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0388768898488121,
+    "active": [
+     18,
+     463
+    ],
+    "stage_times": [
+     7.08,
+     8.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      463
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 232,
+      "stop": 350,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 354,
+      "stop": 355,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 412,
+      "stop": 413,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5724656032952335,
+      0.08465984890719837,
+      1.2314864048753628e-09
+     ],
+     "red_cup": [
+      0.5761521553316695,
+      -0.05745179115279015,
+      1.887691725578777e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:42:55",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000115.hdf5": {
+   "key": [
+    970857,
+    1796654594.1712637
+   ],
+   "audit": {
+    "file": "episode_000115.hdf5",
+    "num_steps": 626,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03514376996805113,
+    "active": [
+     22,
+     626
+    ],
+    "stage_times": [
+     10.8,
+     11.5
+    ],
+    "operator_runs": [
+     [
+      0,
+      626
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 282,
+      "stop": 289,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 290,
+      "stop": 529,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 540,
+      "stop": 541,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 575,
+      "stop": 576,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6068036470944195,
+      -0.19660611633355238,
+      9.355961489309704e-10
+     ],
+     "red_cup": [
+      0.5151210213882345,
+      0.20377703830158958,
+      1.6119619163484895e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:43:13",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000116.hdf5": {
+   "key": [
+    986584,
+    1796654631.9945803
+   ],
+   "audit": {
+    "file": "episode_000116.hdf5",
+    "num_steps": 641,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.060842433697347875,
+    "active": [
+     39,
+     641
+    ],
+    "stage_times": [
+     10.92,
+     11.86
+    ],
+    "operator_runs": [
+     [
+      0,
+      641
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 308,
+      "stop": 314,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 315,
+      "stop": 503,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 504,
+      "stop": 534,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 546,
+      "stop": 547,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 593,
+      "stop": 594,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6091582105603344,
+      0.230200306858107,
+      8.188062919470298e-10
+     ],
+     "red_cup": [
+      0.4528855652213219,
+      -0.07765693385746578,
+      1.6136382972027832e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:43:51",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000117.hdf5": {
+   "key": [
+    845481,
+    1796654696.9412167
+   ],
+   "audit": {
+    "file": "episode_000117.hdf5",
+    "num_steps": 479,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0375782881002088,
+    "active": [
+     18,
+     479
+    ],
+    "stage_times": [
+     7.64,
+     8.56
+    ],
+    "operator_runs": [
+     [
+      0,
+      479
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 167,
+      "stop": 174,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 175,
+      "stop": 378,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 382,
+      "stop": 383,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 428,
+      "stop": 429,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5938760465310616,
+      0.24699957855146493,
+      1.5103649354970974e-09
+     ],
+     "red_cup": [
+      0.6253921095967414,
+      0.08994153628726291,
+      2.6494183170049627e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:44:56",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000118.hdf5": {
+   "key": [
+    857135,
+    1796654712.801209
+   ],
+   "audit": {
+    "file": "episode_000118.hdf5",
+    "num_steps": 531,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.052730696798493404,
+    "active": [
+     28,
+     531
+    ],
+    "stage_times": [
+     8.5,
+     9.58
+    ],
+    "operator_runs": [
+     [
+      0,
+      531
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 234,
+      "stop": 235,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 236,
+      "stop": 422,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 425,
+      "stop": 426,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 479,
+      "stop": 480,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5347664081119795,
+      -0.15093301958317562,
+      7.214937329812843e-10
+     ],
+     "red_cup": [
+      0.516094888095308,
+      0.18411189975476033,
+      1.6547747786999079e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:45:12",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000119.hdf5": {
+   "key": [
+    732080,
+    1796654726.157869
+   ],
+   "audit": {
+    "file": "episode_000119.hdf5",
+    "num_steps": 399,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.045112781954887216,
+    "active": [
+     18,
+     399
+    ],
+    "stage_times": [
+     5.98,
+     6.94
+    ],
+    "operator_runs": [
+     [
+      0,
+      399
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 146,
+      "stop": 296,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 299,
+      "stop": 300,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 347,
+      "stop": 348,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.632594871106115,
+      -0.2427907912903422,
+      1.2410073114893354e-09
+     ],
+     "red_cup": [
+      0.5950016774610202,
+      -0.09933717142133201,
+      1.266923681210428e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:45:25",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000120.hdf5": {
+   "key": [
+    959942,
+    1796654744.0345266
+   ],
+   "audit": {
+    "file": "episode_000120.hdf5",
+    "num_steps": 620,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02741935483870972,
+    "active": [
+     16,
+     619
+    ],
+    "stage_times": [
+     10.6,
+     11.38
+    ],
+    "operator_runs": [
+     [
+      0,
+      620
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 269,
+      "stop": 289,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 290,
+      "stop": 514,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 530,
+      "stop": 531,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 569,
+      "stop": 570,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5803883090862332,
+      -0.27759719966556956,
+      6.20142786313216e-10
+     ],
+     "red_cup": [
+      0.4959615953926004,
+      -0.07740175458204009,
+      1.5794396542870978e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:45:43",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000121.hdf5": {
+   "key": [
+    873004,
+    1796654761.1011846
+   ],
+   "audit": {
+    "file": "episode_000121.hdf5",
+    "num_steps": 542,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03321033210332103,
+    "active": [
+     18,
+     542
+    ],
+    "stage_times": [
+     8.9,
+     9.82
+    ],
+    "operator_runs": [
+     [
+      0,
+      542
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 241,
+      "stop": 431,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 445,
+      "stop": 446,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 491,
+      "stop": 492,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6145050004831851,
+      -0.09502774573659298,
+      7.121607215598785e-10
+     ],
+     "red_cup": [
+      0.5434811112381428,
+      0.14607571885254594,
+      1.7345356418185027e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:46:00",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000122.hdf5": {
+   "key": [
+    882667,
+    1796654799.254498
+   ],
+   "audit": {
+    "file": "episode_000122.hdf5",
+    "num_steps": 504,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.07341269841269837,
+    "active": [
+     19,
+     486
+    ],
+    "stage_times": [
+     8.02,
+     9.04
+    ],
+    "operator_runs": [
+     [
+      0,
+      504
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 169,
+      "stop": 185,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 186,
+      "stop": 391,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 401,
+      "stop": 402,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 452,
+      "stop": 453,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6288106944804693,
+      -0.19855290065431122,
+      1.2909587414086539e-09
+     ],
+     "red_cup": [
+      0.566602425177923,
+      0.1401896371541009,
+      2.090252953803626e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:46:39",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000123.hdf5": {
+   "key": [
+    912524,
+    1796654827.487816
+   ],
+   "audit": {
+    "file": "episode_000123.hdf5",
+    "num_steps": 572,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04895104895104896,
+    "active": [
+     19,
+     563
+    ],
+    "stage_times": [
+     9.2,
+     10.42
+    ],
+    "operator_runs": [
+     [
+      0,
+      572
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 252,
+      "stop": 449,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 460,
+      "stop": 461,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 521,
+      "stop": 522,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4699858335490133,
+      -0.15845928233347362,
+      1.0484208632870715e-09
+     ],
+     "red_cup": [
+      0.5697151450811575,
+      -0.2736174720570946,
+      -1.5142406521946306e-27
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:47:07",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000124.hdf5": {
+   "key": [
+    953846,
+    1796654848.9711378
+   ],
+   "audit": {
+    "file": "episode_000124.hdf5",
+    "num_steps": 613,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.004893964110929905,
+    "active": [
+     3,
+     613
+    ],
+    "stage_times": [
+     10.0,
+     11.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      613
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 252,
+      "stop": 468,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 500,
+      "stop": 501,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 562,
+      "stop": 563,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6173674546620018,
+      0.16293899343862317,
+      8.003261440270107e-10
+     ],
+     "red_cup": [
+      0.5402268773615246,
+      -0.011956602924413631,
+      1.5277506428394738e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:47:28",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000125.hdf5": {
+   "key": [
+    1062533,
+    1796654874.9744565
+   ],
+   "audit": {
+    "file": "episode_000125.hdf5",
+    "num_steps": 722,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.23268698060941828,
+    "active": [
+     168,
+     722
+    ],
+    "stage_times": [
+     12.38,
+     13.64
+    ],
+    "operator_runs": [
+     [
+      0,
+      722
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 370,
+      "stop": 388,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 389,
+      "stop": 617,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 619,
+      "stop": 620,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 682,
+      "stop": 683,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5511127938892355,
+      0.23483470184691438,
+      1.15819630113557e-09
+     ],
+     "red_cup": [
+      0.5495345874360961,
+      -0.14339304077570322,
+      1.1615032976253444e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:47:54",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000126.hdf5": {
+   "key": [
+    926524,
+    1796654961.6344066
+   ],
+   "audit": {
+    "file": "episode_000126.hdf5",
+    "num_steps": 594,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03198653198653201,
+    "active": [
+     19,
+     594
+    ],
+    "stage_times": [
+     9.68,
+     10.84
+    ],
+    "operator_runs": [
+     [
+      0,
+      594
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 240,
+      "stop": 483,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 484,
+      "stop": 485,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 542,
+      "stop": 543,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.47695111030977777,
+      0.23092638897745932,
+      6.775607761105297e-10
+     ],
+     "red_cup": [
+      0.5928712544984769,
+      -0.19973998751069202,
+      1.6598902634081345e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:49:21",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000127.hdf5": {
+   "key": [
+    885218,
+    1796654978.264397
+   ],
+   "audit": {
+    "file": "episode_000127.hdf5",
+    "num_steps": 505,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.07128712871287124,
+    "active": [
+     19,
+     488
+    ],
+    "stage_times": [
+     8.08,
+     9.06
+    ],
+    "operator_runs": [
+     [
+      0,
+      505
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 218,
+      "stop": 219,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 220,
+      "stop": 225,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 226,
+      "stop": 227,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 228,
+      "stop": 229,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 230,
+      "stop": 372,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 373,
+      "stop": 392,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 404,
+      "stop": 405,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 453,
+      "stop": 454,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6361135271949973,
+      -0.004863743533990873,
+      1.0996999425339253e-09
+     ],
+     "red_cup": [
+      0.4862570396202981,
+      -0.03481500109925826,
+      1.3411889788214537e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:49:38",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000128.hdf5": {
+   "key": [
+    853811,
+    1796654995.2610533
+   ],
+   "audit": {
+    "file": "episode_000128.hdf5",
+    "num_steps": 528,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.08712121212121215,
+    "active": [
+     28,
+     510
+    ],
+    "stage_times": [
+     8.6,
+     9.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      528
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 246,
+      "stop": 420,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 430,
+      "stop": 431,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 476,
+      "stop": 477,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.45851406089786145,
+      0.08281837418889498,
+      1.1629798510958154e-09
+     ],
+     "red_cup": [
+      0.6129867311042688,
+      0.1577920819015554,
+      1.4909508740451e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:49:54",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000129.hdf5": {
+   "key": [
+    885939,
+    1796655013.9477088
+   ],
+   "audit": {
+    "file": "episode_000129.hdf5",
+    "num_steps": 550,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.030909090909090886,
+    "active": [
+     17,
+     550
+    ],
+    "stage_times": [
+     9.04,
+     9.98
+    ],
+    "operator_runs": [
+     [
+      0,
+      550
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 233,
+      "stop": 447,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 452,
+      "stop": 453,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 499,
+      "stop": 500,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6214189034921244,
+      -0.0344653230635543,
+      1.5055764373638982e-09
+     ],
+     "red_cup": [
+      0.5252564464658295,
+      0.2892564896004237,
+      2.1014712079237303e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:50:13",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000130.hdf5": {
+   "key": [
+    889533,
+    1796655054.9776838
+   ],
+   "audit": {
+    "file": "episode_000130.hdf5",
+    "num_steps": 508,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03937007874015752,
+    "active": [
+     20,
+     508
+    ],
+    "stage_times": [
+     7.84,
+     9.1
+    ],
+    "operator_runs": [
+     [
+      0,
+      508
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 188,
+      "stop": 390,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 392,
+      "stop": 393,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 455,
+      "stop": 456,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5745525445841763,
+      -0.24860172342037365,
+      1.2942809993006853e-09
+     ],
+     "red_cup": [
+      0.6108814029279405,
+      0.05325961019197898,
+      2.4105431973468554e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T09:50:54",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000131.hdf5": {
+   "key": [
+    630060,
+    1796656166.7596257
+   ],
+   "audit": {
+    "file": "episode_000131.hdf5",
+    "num_steps": 332,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.051204819277108404,
+    "active": [
+     17,
+     332
+    ],
+    "stage_times": [
+     5.74,
+     6.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      332
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 154,
+      "stop": 277,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 287,
+      "stop": 288,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 312,
+      "stop": 313,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4737928731414192,
+      0.17031544425862047,
+      5.510335589718082e-10
+     ],
+     "red_cup": [
+      0.5714524416246676,
+      -0.21151311361830052,
+      1.2944574926054447e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:09:25",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000132.hdf5": {
+   "key": [
+    570650,
+    1796656260.0292914
+   ],
+   "audit": {
+    "file": "episode_000132.hdf5",
+    "num_steps": 291,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02405498281786944,
+    "active": [
+     7,
+     291
+    ],
+    "stage_times": [
+     5.0,
+     5.42
+    ],
+    "operator_runs": [
+     [
+      0,
+      291
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 118,
+      "stop": 119,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 122,
+      "stop": 240,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 250,
+      "stop": 251,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 271,
+      "stop": 272,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5089664952960243,
+      -0.1872899668496335,
+      5.403934098521178e-10
+     ],
+     "red_cup": [
+      0.6350257124660824,
+      -0.11707806455739447,
+      7.091873241003726e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:10:57",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000133.hdf5": {
+   "key": [
+    590164,
+    1796656313.996137
+   ],
+   "audit": {
+    "file": "episode_000133.hdf5",
+    "num_steps": 305,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02950819672131144,
+    "active": [
+     9,
+     305
+    ],
+    "stage_times": [
+     4.98,
+     5.68
+    ],
+    "operator_runs": [
+     [
+      0,
+      305
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 149,
+      "stop": 248,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 249,
+      "stop": 250,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 284,
+      "stop": 285,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5302694658699073,
+      0.25742344976822573,
+      2.573044978164672e-10
+     ],
+     "red_cup": [
+      0.5700732609010768,
+      0.002907988787746911,
+      9.318184232603543e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:11:51",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000134.hdf5": {
+   "key": [
+    566117,
+    1796656341.0214388
+   ],
+   "audit": {
+    "file": "episode_000134.hdf5",
+    "num_steps": 288,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     288
+    ],
+    "stage_times": [
+     4.68,
+     5.32
+    ],
+    "operator_runs": [
+     [
+      0,
+      288
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 117,
+      "stop": 232,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 234,
+      "stop": 235,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 266,
+      "stop": 267,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6172608751486508,
+      -0.04984135261180633,
+      1.758801386247765e-10
+     ],
+     "red_cup": [
+      0.463591436103515,
+      -0.28500605925806505,
+      -9.807431942851749e-13
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:12:19",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000135.hdf5": {
+   "key": [
+    581036,
+    1796656368.319483
+   ],
+   "audit": {
+    "file": "episode_000135.hdf5",
+    "num_steps": 298,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03691275167785235,
+    "active": [
+     11,
+     298
+    ],
+    "stage_times": [
+     4.9,
+     5.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      298
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 101,
+      "stop": 103,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 104,
+      "stop": 217,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 218,
+      "stop": 235,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 240,
+      "stop": 241,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 242,
+      "stop": 243,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 245,
+      "stop": 246,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 276,
+      "stop": 277,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.47174904592598765,
+      0.13814731000992847,
+      1.5995822430505676e-10
+     ],
+     "red_cup": [
+      0.5815085712467661,
+      -0.18412206182214733,
+      2.91637242193235e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:12:46",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000136.hdf5": {
+   "key": [
+    611252,
+    1796656397.6216433
+   ],
+   "audit": {
+    "file": "episode_000136.hdf5",
+    "num_steps": 319,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.01253918495297801,
+    "active": [
+     4,
+     319
+    ],
+    "stage_times": [
+     5.5,
+     5.92
+    ],
+    "operator_runs": [
+     [
+      0,
+      319
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 125,
+      "stop": 264,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 275,
+      "stop": 276,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 296,
+      "stop": 297,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.46493122739639114,
+      -0.24410279015962896,
+      -3.812841804591683e-12
+     ],
+     "red_cup": [
+      0.4883606492632664,
+      0.2393069823844756,
+      2.77877174201422e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:13:15",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000137.hdf5": {
+   "key": [
+    589634,
+    1796656437.0916677
+   ],
+   "audit": {
+    "file": "episode_000137.hdf5",
+    "num_steps": 305,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.013114754098360604,
+    "active": [
+     4,
+     305
+    ],
+    "stage_times": [
+     4.98,
+     5.7
+    ],
+    "operator_runs": [
+     [
+      0,
+      305
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 161,
+      "stop": 234,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 237,
+      "stop": 238,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 249,
+      "stop": 250,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 285,
+      "stop": 286,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5707347848143729,
+      0.01805254405314061,
+      4.746769180413834e-10
+     ],
+     "red_cup": [
+      0.6466822972469342,
+      -0.09130647738255367,
+      1.139992549973202e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:13:54",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000138.hdf5": {
+   "key": [
+    713926,
+    1796656493.6086442
+   ],
+   "audit": {
+    "file": "episode_000138.hdf5",
+    "num_steps": 389,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.033419023136246784,
+    "active": [
+     13,
+     389
+    ],
+    "stage_times": [
+     6.7,
+     7.34
+    ],
+    "operator_runs": [
+     [
+      0,
+      389
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 196,
+      "stop": 332,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 335,
+      "stop": 336,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 367,
+      "stop": 368,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.56978099575994,
+      -0.13112000729386195,
+      4.86739406547458e-10
+     ],
+     "red_cup": [
+      0.4752215243354828,
+      0.25321023984187996,
+      3.406959289090695e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:14:51",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000139.hdf5": {
+   "key": [
+    615045,
+    1796656522.593041
+   ],
+   "audit": {
+    "file": "episode_000139.hdf5",
+    "num_steps": 321,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.012461059190031154,
+    "active": [
+     4,
+     321
+    ],
+    "stage_times": [
+     5.16,
+     6.0
+    ],
+    "operator_runs": [
+     [
+      0,
+      321
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 115,
+      "stop": 257,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 258,
+      "stop": 259,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 300,
+      "stop": 301,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.462057880987351,
+      0.07501900613280035,
+      2.0006651848242317e-10
+     ],
+     "red_cup": [
+      0.6461821216937583,
+      0.18453289959600355,
+      6.1037819463062e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:15:20",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000140.hdf5": {
+   "key": [
+    620444,
+    1796656554.9707634
+   ],
+   "audit": {
+    "file": "episode_000140.hdf5",
+    "num_steps": 325,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     325
+    ],
+    "stage_times": [
+     5.22,
+     6.08
+    ],
+    "operator_runs": [
+     [
+      0,
+      325
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 124,
+      "stop": 125,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 126,
+      "stop": 186,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 187,
+      "stop": 188,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 189,
+      "stop": 260,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 261,
+      "stop": 262,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 304,
+      "stop": 305,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.563823898409223,
+      0.15647571382443468,
+      4.095771721619028e-10
+     ],
+     "red_cup": [
+      0.5016811883423699,
+      -0.23141385388972097,
+      2.912035070133574e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:15:52",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000141.hdf5": {
+   "key": [
+    707250,
+    1796656603.6404827
+   ],
+   "audit": {
+    "file": "episode_000141.hdf5",
+    "num_steps": 383,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.036553524804177506,
+    "active": [
+     14,
+     383
+    ],
+    "stage_times": [
+     6.04,
+     7.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      383
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 179,
+      "stop": 289,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 290,
+      "stop": 301,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 302,
+      "stop": 303,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 362,
+      "stop": 363,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6394589504483119,
+      -0.010689171610158206,
+      5.809311868597718e-10
+     ],
+     "red_cup": [
+      0.6405561349471703,
+      0.15690945142500254,
+      8.292702985087453e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:16:41",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000142.hdf5": {
+   "key": [
+    550669,
+    1796656630.494518
+   ],
+   "audit": {
+    "file": "episode_000142.hdf5",
+    "num_steps": 278,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.017985611510791366,
+    "active": [
+     5,
+     278
+    ],
+    "stage_times": [
+     4.38,
+     5.16
+    ],
+    "operator_runs": [
+     [
+      0,
+      278
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 92,
+      "stop": 93,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 100,
+      "stop": 101,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 102,
+      "stop": 219,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 219,
+      "stop": 220,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 258,
+      "stop": 259,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6021151077943935,
+      -0.17786646826489472,
+      3.751839859289155e-10
+     ],
+     "red_cup": [
+      0.5506122291405359,
+      0.08523720443832485,
+      4.0518999167851467e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:17:08",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000143.hdf5": {
+   "key": [
+    555686,
+    1796656658.2913523
+   ],
+   "audit": {
+    "file": "episode_000143.hdf5",
+    "num_steps": 281,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03558718861209964,
+    "active": [
+     10,
+     281
+    ],
+    "stage_times": [
+     4.3,
+     5.2
+    ],
+    "operator_runs": [
+     [
+      0,
+      281
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 106,
+      "stop": 212,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 215,
+      "stop": 216,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 260,
+      "stop": 261,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.624733383939199,
+      -0.01509689213209815,
+      1.1367879957769341e-10
+     ],
+     "red_cup": [
+      0.5144051906748754,
+      -0.054666911179041586,
+      -8.362300938278474e-28
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:17:35",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000144.hdf5": {
+   "key": [
+    651618,
+    1796656697.5108297
+   ],
+   "audit": {
+    "file": "episode_000144.hdf5",
+    "num_steps": 345,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.020289855072463725,
+    "active": [
+     7,
+     345
+    ],
+    "stage_times": [
+     3.92,
+     5.66
+    ],
+    "operator_runs": [
+     [
+      0,
+      345
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 118,
+      "stop": 194,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 196,
+      "stop": 197,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 283,
+      "stop": 284,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6229821715707318,
+      0.08097694640571747,
+      3.1064898645366553e-10
+     ],
+     "red_cup": [
+      0.49026552917486377,
+      0.04662326929752728,
+      1.4733512181344344e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:18:17",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000145.hdf5": {
+   "key": [
+    994194,
+    1796656716.8969767
+   ],
+   "audit": {
+    "file": "episode_000145.hdf5",
+    "num_steps": 647,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03863987635239563,
+    "active": [
+     25,
+     647
+    ],
+    "stage_times": [
+     10.5,
+     11.92
+    ],
+    "operator_runs": [
+     [
+      0,
+      647
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 324,
+      "stop": 523,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 525,
+      "stop": 526,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 596,
+      "stop": 597,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.45197314862104615,
+      0.19920602496353979,
+      1.010521392417803e-09
+     ],
+     "red_cup": [
+      0.5830213748457614,
+      0.1424570590138625,
+      1.7293767436765176e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:18:36",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000146.hdf5": {
+   "key": [
+    1095068,
+    1796656736.6796348
+   ],
+   "audit": {
+    "file": "episode_000146.hdf5",
+    "num_steps": 736,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03804347826086951,
+    "active": [
+     28,
+     736
+    ],
+    "stage_times": [
+     12.52,
+     13.7
+    ],
+    "operator_runs": [
+     [
+      0,
+      736
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 304,
+      "stop": 305,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 306,
+      "stop": 624,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 626,
+      "stop": 627,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 685,
+      "stop": 686,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4775357059039975,
+      0.2747362997031589,
+      1.1377433339308367e-09
+     ],
+     "red_cup": [
+      0.5021889615011728,
+      -0.08528863750997731,
+      1.9372852548278444e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:18:56",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000147.hdf5": {
+   "key": [
+    842200,
+    1796656752.2023492
+   ],
+   "audit": {
+    "file": "episode_000147.hdf5",
+    "num_steps": 477,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.05660377358490565,
+    "active": [
+     27,
+     477
+    ],
+    "stage_times": [
+     7.3,
+     8.5
+    ],
+    "operator_runs": [
+     [
+      0,
+      477
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 173,
+      "stop": 364,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 365,
+      "stop": 366,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 425,
+      "stop": 426,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5170748695552444,
+      0.18748401454656244,
+      1.0554150831591445e-09
+     ],
+     "red_cup": [
+      0.6006992741471927,
+      -0.03477290603097537,
+      1.4523957183134824e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:19:11",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000148.hdf5": {
+   "key": [
+    942444,
+    1796656770.2348788
+   ],
+   "audit": {
+    "file": "episode_000148.hdf5",
+    "num_steps": 605,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.034710743801652844,
+    "active": [
+     21,
+     605
+    ],
+    "stage_times": [
+     9.22,
+     11.06
+    ],
+    "operator_runs": [
+     [
+      0,
+      605
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 259,
+      "stop": 483,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 461,
+      "stop": 462,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 553,
+      "stop": 554,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5829025764185366,
+      0.12143045996202732,
+      1.1000666227170583e-09
+     ],
+     "red_cup": [
+      0.5212091677317486,
+      -0.013977564548306187,
+      1.6032135028199828e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:19:29",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000149.hdf5": {
+   "key": [
+    1023061,
+    1796656803.7565134
+   ],
+   "audit": {
+    "file": "episode_000149.hdf5",
+    "num_steps": 667,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.040479760119940034,
+    "active": [
+     27,
+     667
+    ],
+    "stage_times": [
+     11.24,
+     12.28
+    ],
+    "operator_runs": [
+     [
+      0,
+      667
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 287,
+      "stop": 561,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 562,
+      "stop": 563,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 614,
+      "stop": 615,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5161809651416058,
+      0.2867481075235619,
+      7.74606546509518e-10
+     ],
+     "red_cup": [
+      0.46819357497094477,
+      -0.19262181646290277,
+      1.919478298625317e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:20:03",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000150.hdf5": {
+   "key": [
+    919853,
+    1796656820.1122704
+   ],
+   "audit": {
+    "file": "episode_000150.hdf5",
+    "num_steps": 578,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04325259515570934,
+    "active": [
+     25,
+     578
+    ],
+    "stage_times": [
+     9.54,
+     10.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      578
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 291,
+      "stop": 295,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 296,
+      "stop": 302,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 303,
+      "stop": 475,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 477,
+      "stop": 478,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 526,
+      "stop": 527,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4689631776261889,
+      -0.07226906786256325,
+      7.580066782234539e-10
+     ],
+     "red_cup": [
+      0.5148343508563401,
+      -0.2642343832705524,
+      7.22089909758264e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:20:19",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000151.hdf5": {
+   "key": [
+    880204,
+    1796656855.61015
+   ],
+   "audit": {
+    "file": "episode_000151.hdf5",
+    "num_steps": 503,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.035785288270377746,
+    "active": [
+     18,
+     503
+    ],
+    "stage_times": [
+     7.4,
+     9.02
+    ],
+    "operator_runs": [
+     [
+      0,
+      503
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 212,
+      "stop": 379,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 370,
+      "stop": 371,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 451,
+      "stop": 452,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6145332106363889,
+      -0.1689740280803043,
+      1.3219383809556615e-09
+     ],
+     "red_cup": [
+      0.45111308639033626,
+      -0.22647991140181584,
+      2.027689336372541e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:20:55",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000152.hdf5": {
+   "key": [
+    1039788,
+    1796656914.9662676
+   ],
+   "audit": {
+    "file": "episode_000152.hdf5",
+    "num_steps": 691,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03039073806078152,
+    "active": [
+     21,
+     691
+    ],
+    "stage_times": [
+     11.8,
+     12.8
+    ],
+    "operator_runs": [
+     [
+      0,
+      691
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 319,
+      "stop": 327,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 328,
+      "stop": 588,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 590,
+      "stop": 591,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 640,
+      "stop": 641,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5478517560703376,
+      -0.13403816994569298,
+      1.840625276520228e-09
+     ],
+     "red_cup": [
+      0.4689161381336586,
+      0.12569212474770386,
+      2.032640820652087e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:21:54",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000153.hdf5": {
+   "key": [
+    968023,
+    1796656932.8350372
+   ],
+   "audit": {
+    "file": "episode_000153.hdf5",
+    "num_steps": 624,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.033653846153846145,
+    "active": [
+     21,
+     624
+    ],
+    "stage_times": [
+     10.06,
+     11.46
+    ],
+    "operator_runs": [
+     [
+      0,
+      624
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 256,
+      "stop": 511,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 503,
+      "stop": 504,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 573,
+      "stop": 574,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5132991806098113,
+      -0.0015525520054790456,
+      1.2158508947011558e-09
+     ],
+     "red_cup": [
+      0.6386862528566668,
+      0.2439697431677381,
+      1.3302423301873163e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:22:12",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000154.hdf5": {
+   "key": [
+    864396,
+    1796656951.757044
+   ],
+   "audit": {
+    "file": "episode_000154.hdf5",
+    "num_steps": 536,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04477611940298509,
+    "active": [
+     24,
+     536
+    ],
+    "stage_times": [
+     8.6,
+     9.7
+    ],
+    "operator_runs": [
+     [
+      0,
+      536
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 248,
+      "stop": 254,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 255,
+      "stop": 428,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 430,
+      "stop": 431,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 485,
+      "stop": 486,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6202327645664057,
+      0.20704944323447913,
+      1.5575677972911396e-09
+     ],
+     "red_cup": [
+      0.6257151208190538,
+      0.04122776099468579,
+      2.2636569307474195e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:22:31",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000155.hdf5": {
+   "key": [
+    935692,
+    1796656975.4720187
+   ],
+   "audit": {
+    "file": "episode_000155.hdf5",
+    "num_steps": 600,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03500000000000003,
+    "active": [
+     21,
+     600
+    ],
+    "stage_times": [
+     9.88,
+     10.96
+    ],
+    "operator_runs": [
+     [
+      0,
+      600
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 285,
+      "stop": 290,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 291,
+      "stop": 292,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 293,
+      "stop": 297,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 298,
+      "stop": 491,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 494,
+      "stop": 495,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 548,
+      "stop": 549,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5222885453538382,
+      -0.23440386364496538,
+      2.5268765220394002e-09
+     ],
+     "red_cup": [
+      0.4709557399768868,
+      0.012163701472346368,
+      3.866523520593369e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:22:55",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000156.hdf5": {
+   "key": [
+    872917,
+    1796656990.8942366
+   ],
+   "audit": {
+    "file": "episode_000156.hdf5",
+    "num_steps": 541,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0406654343807763,
+    "active": [
+     22,
+     541
+    ],
+    "stage_times": [
+     8.68,
+     9.8
+    ],
+    "operator_runs": [
+     [
+      0,
+      541
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 257,
+      "stop": 432,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 434,
+      "stop": 435,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 490,
+      "stop": 491,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6291442855821384,
+      -0.07068703844089153,
+      9.888711292869157e-10
+     ],
+     "red_cup": [
+      0.6473712917150589,
+      0.18559974712492372,
+      3.667693737729333e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:23:10",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000157.hdf5": {
+   "key": [
+    819568,
+    1796657022.5219178
+   ],
+   "audit": {
+    "file": "episode_000157.hdf5",
+    "num_steps": 462,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04329004329004327,
+    "active": [
+     20,
+     462
+    ],
+    "stage_times": [
+     7.22,
+     8.2
+    ],
+    "operator_runs": [
+     [
+      0,
+      462
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 198,
+      "stop": 360,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 361,
+      "stop": 362,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 410,
+      "stop": 411,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6104924288998791,
+      -0.17894521275169603,
+      9.743372829156773e-10
+     ],
+     "red_cup": [
+      0.6062366328865876,
+      0.14607024522625267,
+      1.994121548023918e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:23:42",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000158.hdf5": {
+   "key": [
+    859919,
+    1796657038.3374114
+   ],
+   "audit": {
+    "file": "episode_000158.hdf5",
+    "num_steps": 532,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0357142857142857,
+    "active": [
+     19,
+     532
+    ],
+    "stage_times": [
+     8.3,
+     9.62
+    ],
+    "operator_runs": [
+     [
+      0,
+      532
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 255,
+      "stop": 409,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 415,
+      "stop": 416,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 481,
+      "stop": 482,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5739390104026182,
+      0.038179786677276346,
+      1.1188371678595813e-09
+     ],
+     "red_cup": [
+      0.5041719412923629,
+      -0.07848421282081727,
+      1.2281579515629433e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:23:58",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000159.hdf5": {
+   "key": [
+    908703,
+    1796657054.4075575
+   ],
+   "audit": {
+    "file": "episode_000159.hdf5",
+    "num_steps": 567,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.031746031746031744,
+    "active": [
+     18,
+     567
+    ],
+    "stage_times": [
+     9.2,
+     10.32
+    ],
+    "operator_runs": [
+     [
+      0,
+      567
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 296,
+      "stop": 303,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 304,
+      "stop": 458,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 460,
+      "stop": 461,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 516,
+      "stop": 517,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6013685811603303,
+      -0.003857407269989996,
+      6.103063833069517e-10
+     ],
+     "red_cup": [
+      0.5865504549864524,
+      -0.2983422495918418,
+      5.862615495425435e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:24:14",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000160.hdf5": {
+   "key": [
+    894862,
+    1796657070.4658144
+   ],
+   "audit": {
+    "file": "episode_000160.hdf5",
+    "num_steps": 557,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03411131059245964,
+    "active": [
+     19,
+     557
+    ],
+    "stage_times": [
+     9.1,
+     10.12
+    ],
+    "operator_runs": [
+     [
+      0,
+      557
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 191,
+      "stop": 454,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 455,
+      "stop": 456,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 506,
+      "stop": 507,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5670711989703022,
+      -0.29140602944875676,
+      2.513296529915e-27
+     ],
+     "red_cup": [
+      0.5236884302471505,
+      0.04305933369485691,
+      1.2153826128670142e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:24:30",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000161.hdf5": {
+   "key": [
+    906193,
+    1796657108.525656
+   ],
+   "audit": {
+    "file": "episode_000161.hdf5",
+    "num_steps": 567,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02645502645502651,
+    "active": [
+     15,
+     567
+    ],
+    "stage_times": [
+     9.2,
+     10.32
+    ],
+    "operator_runs": [
+     [
+      0,
+      567
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 220,
+      "stop": 460,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 460,
+      "stop": 461,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 516,
+      "stop": 517,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5420892922392033,
+      0.24296019829961632,
+      7.858700362342854e-10
+     ],
+     "red_cup": [
+      0.6031994232209692,
+      -0.16168397190928138,
+      1.9725013860464466e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:25:08",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000162.hdf5": {
+   "key": [
+    1013098,
+    1796657126.8335788
+   ],
+   "audit": {
+    "file": "episode_000162.hdf5",
+    "num_steps": 660,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.022727272727272707,
+    "active": [
+     15,
+     660
+    ],
+    "stage_times": [
+     11.16,
+     12.16
+    ],
+    "operator_runs": [
+     [
+      0,
+      660
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 297,
+      "stop": 301,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 302,
+      "stop": 531,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 532,
+      "stop": 535,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 538,
+      "stop": 552,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 558,
+      "stop": 559,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 608,
+      "stop": 609,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.48442233805983304,
+      -0.09475978724935345,
+      9.565415408290717e-10
+     ],
+     "red_cup": [
+      0.45319905370856545,
+      0.21592737959320943,
+      1.2927383961610857e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:25:26",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000163.hdf5": {
+   "key": [
+    970750,
+    1796657163.4022877
+   ],
+   "audit": {
+    "file": "episode_000163.hdf5",
+    "num_steps": 627,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.027113237639553422,
+    "active": [
+     17,
+     627
+    ],
+    "stage_times": [
+     10.1,
+     11.52
+    ],
+    "operator_runs": [
+     [
+      0,
+      627
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 309,
+      "stop": 317,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 318,
+      "stop": 502,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 505,
+      "stop": 506,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 576,
+      "stop": 577,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4508773640754899,
+      0.18152537348792344,
+      1.2890081458747766e-09
+     ],
+     "red_cup": [
+      0.5465552403252334,
+      0.2899761497074543,
+      9.158723167594399e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:26:03",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000164.hdf5": {
+   "key": [
+    832532,
+    1796657178.4962983
+   ],
+   "audit": {
+    "file": "episode_000164.hdf5",
+    "num_steps": 469,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     469
+    ],
+    "stage_times": [
+     7.28,
+     8.34
+    ],
+    "operator_runs": [
+     [
+      0,
+      469
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 187,
+      "stop": 197,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 198,
+      "stop": 363,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 364,
+      "stop": 365,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 417,
+      "stop": 418,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6179855038831625,
+      0.10491577361733241,
+      9.42275160610539e-10
+     ],
+     "red_cup": [
+      0.6381050942220421,
+      0.00018071174165388312,
+      1.518942679778701e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:26:18",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000165.hdf5": {
+   "key": [
+    886511,
+    1796657194.5635886
+   ],
+   "audit": {
+    "file": "episode_000165.hdf5",
+    "num_steps": 506,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03952569169960474,
+    "active": [
+     20,
+     506
+    ],
+    "stage_times": [
+     8.14,
+     9.08
+    ],
+    "operator_runs": [
+     [
+      0,
+      506
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 159,
+      "stop": 388,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 407,
+      "stop": 408,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 454,
+      "stop": 455,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6111096964839553,
+      -0.20738762879012954,
+      4.91506132171329e-10
+     ],
+     "red_cup": [
+      0.5919276539208604,
+      0.0750530922344782,
+      1.3471813722035463e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:26:34",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000166.hdf5": {
+   "key": [
+    868642,
+    1796657211.3808074
+   ],
+   "audit": {
+    "file": "episode_000166.hdf5",
+    "num_steps": 538,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03159851301115246,
+    "active": [
+     17,
+     538
+    ],
+    "stage_times": [
+     8.6,
+     9.72
+    ],
+    "operator_runs": [
+     [
+      0,
+      538
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 216,
+      "stop": 226,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 227,
+      "stop": 429,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 430,
+      "stop": 431,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 486,
+      "stop": 487,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5082375914807875,
+      -0.12838397426498502,
+      1.152030397802569e-09
+     ],
+     "red_cup": [
+      0.5366828128174983,
+      0.14686361841280757,
+      1.2856654331337012e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:26:51",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000167.hdf5": {
+   "key": [
+    879552,
+    1796657228.9746149
+   ],
+   "audit": {
+    "file": "episode_000167.hdf5",
+    "num_steps": 546,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02930402930402931,
+    "active": [
+     16,
+     546
+    ],
+    "stage_times": [
+     8.72,
+     9.9
+    ],
+    "operator_runs": [
+     [
+      0,
+      546
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 249,
+      "stop": 436,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 436,
+      "stop": 437,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 495,
+      "stop": 496,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5275131748458575,
+      0.21563356308651566,
+      8.150941935900229e-10
+     ],
+     "red_cup": [
+      0.5953840128096418,
+      0.08688383799222403,
+      1.2881807673408905e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:27:08",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000168.hdf5": {
+   "key": [
+    872419,
+    1796657243.9716074
+   ],
+   "audit": {
+    "file": "episode_000168.hdf5",
+    "num_steps": 497,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04024144869215296,
+    "active": [
+     20,
+     497
+    ],
+    "stage_times": [
+     7.9,
+     8.9
+    ],
+    "operator_runs": [
+     [
+      0,
+      497
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 252,
+      "stop": 253,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 254,
+      "stop": 368,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 369,
+      "stop": 396,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 395,
+      "stop": 396,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 445,
+      "stop": 446,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6076176405099619,
+      0.012801235319275604,
+      7.889509530788309e-10
+     ],
+     "red_cup": [
+      0.6147847111776114,
+      -0.1412439315878353,
+      1.3014277981529622e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:27:23",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000169.hdf5": {
+   "key": [
+    1017473,
+    1796657262.748587
+   ],
+   "audit": {
+    "file": "episode_000169.hdf5",
+    "num_steps": 661,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02874432677760963,
+    "active": [
+     19,
+     661
+    ],
+    "stage_times": [
+     10.76,
+     12.2
+    ],
+    "operator_runs": [
+     [
+      0,
+      661
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 264,
+      "stop": 535,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 538,
+      "stop": 539,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 540,
+      "stop": 541,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 610,
+      "stop": 611,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5348021950489851,
+      -0.021563942181319146,
+      8.57754735685303e-10
+     ],
+     "red_cup": [
+      0.6476283876820151,
+      0.29646775063102093,
+      3.128197254408618e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:27:42",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000170.hdf5": {
+   "key": [
+    918076,
+    1796657279.6687841
+   ],
+   "audit": {
+    "file": "episode_000170.hdf5",
+    "num_steps": 575,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03304347826086962,
+    "active": [
+     19,
+     575
+    ],
+    "stage_times": [
+     9.34,
+     10.46
+    ],
+    "operator_runs": [
+     [
+      0,
+      575
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 282,
+      "stop": 283,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 284,
+      "stop": 466,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 467,
+      "stop": 468,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 523,
+      "stop": 524,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.47746648598024705,
+      0.18514937959247516,
+      9.56959537908149e-10
+     ],
+     "red_cup": [
+      0.537016019580422,
+      -0.014593013396794391,
+      1.3213415638145856e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:27:59",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000171.hdf5": {
+   "key": [
+    1007334,
+    1796657326.2189515
+   ],
+   "audit": {
+    "file": "episode_000171.hdf5",
+    "num_steps": 657,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0365296803652968,
+    "active": [
+     24,
+     657
+    ],
+    "stage_times": [
+     10.82,
+     12.12
+    ],
+    "operator_runs": [
+     [
+      0,
+      657
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 369,
+      "stop": 540,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 541,
+      "stop": 542,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 606,
+      "stop": 607,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.48617374824356985,
+      -0.11533264511358973,
+      1.1478562799271895e-09
+     ],
+     "red_cup": [
+      0.47229286050035646,
+      -0.23753286748649463,
+      1.292615817171354e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:28:45",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000172.hdf5": {
+   "key": [
+    922117,
+    1796657343.202223
+   ],
+   "audit": {
+    "file": "episode_000172.hdf5",
+    "num_steps": 578,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.05709342560553632,
+    "active": [
+     18,
+     563
+    ],
+    "stage_times": [
+     9.22,
+     10.54
+    ],
+    "operator_runs": [
+     [
+      0,
+      578
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 237,
+      "stop": 244,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 246,
+      "stop": 461,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 461,
+      "stop": 462,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 527,
+      "stop": 528,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6365388898470302,
+      0.06309782553891705,
+      6.741886531714383e-10
+     ],
+     "red_cup": [
+      0.5902411557839902,
+      -0.17924972947824636,
+      1.914431721859817e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:29:02",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000173.hdf5": {
+   "key": [
+    890350,
+    1796657361.7554219
+   ],
+   "audit": {
+    "file": "episode_000173.hdf5",
+    "num_steps": 555,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.037837837837837784,
+    "active": [
+     21,
+     555
+    ],
+    "stage_times": [
+     8.98,
+     10.08
+    ],
+    "operator_runs": [
+     [
+      0,
+      555
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 218,
+      "stop": 230,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 231,
+      "stop": 451,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 449,
+      "stop": 450,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 504,
+      "stop": 505,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5495770720073536,
+      -0.07414205812902842,
+      1.584393046690152e-09
+     ],
+     "red_cup": [
+      0.5850716372296543,
+      0.17708525477225273,
+      1.3677432235554702e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:29:21",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000174.hdf5": {
+   "key": [
+    920418,
+    1796657378.665242
+   ],
+   "audit": {
+    "file": "episode_000174.hdf5",
+    "num_steps": 576,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02604166666666663,
+    "active": [
+     15,
+     576
+    ],
+    "stage_times": [
+     9.24,
+     10.48
+    ],
+    "operator_runs": [
+     [
+      0,
+      576
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 215,
+      "stop": 222,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 223,
+      "stop": 469,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 462,
+      "stop": 463,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 524,
+      "stop": 525,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5085133345183537,
+      0.19120448067098134,
+      5.580442841815354e-10
+     ],
+     "red_cup": [
+      0.4786261193807874,
+      -0.1949200527349898,
+      1.725481654863594e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:29:38",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000175.hdf5": {
+   "key": [
+    975825,
+    1796657396.8349924
+   ],
+   "audit": {
+    "file": "episode_000175.hdf5",
+    "num_steps": 630,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.030158730158730163,
+    "active": [
+     19,
+     630
+    ],
+    "stage_times": [
+     10.22,
+     11.56
+    ],
+    "operator_runs": [
+     [
+      0,
+      630
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 300,
+      "stop": 303,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 304,
+      "stop": 510,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 511,
+      "stop": 512,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 578,
+      "stop": 579,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5417875092832989,
+      0.025848248075469444,
+      1.1478911650311963e-09
+     ],
+     "red_cup": [
+      0.6445665155146992,
+      0.250559730626909,
+      8.868855377127505e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:29:56",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000176.hdf5": {
+   "key": [
+    913550,
+    1796657412.8380604
+   ],
+   "audit": {
+    "file": "episode_000176.hdf5",
+    "num_steps": 571,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02977232924693518,
+    "active": [
+     17,
+     571
+    ],
+    "stage_times": [
+     8.84,
+     10.38
+    ],
+    "operator_runs": [
+     [
+      0,
+      571
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 265,
+      "stop": 267,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 268,
+      "stop": 441,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 442,
+      "stop": 443,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 519,
+      "stop": 520,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5469532664133337,
+      0.1507132701000532,
+      8.134441832937342e-10
+     ],
+     "red_cup": [
+      0.5504770437583791,
+      0.2734873058837204,
+      1.7666808418997214e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:30:12",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000177.hdf5": {
+   "key": [
+    962864,
+    1796657432.371016
+   ],
+   "audit": {
+    "file": "episode_000177.hdf5",
+    "num_steps": 619,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.024232633279482996,
+    "active": [
+     15,
+     619
+    ],
+    "stage_times": [
+     9.96,
+     11.36
+    ],
+    "operator_runs": [
+     [
+      0,
+      619
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 256,
+      "stop": 474,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 475,
+      "stop": 503,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 498,
+      "stop": 499,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 568,
+      "stop": 569,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6142810476692593,
+      -0.0637692132065689,
+      1.3810068483924256e-09
+     ],
+     "red_cup": [
+      0.4664164199885576,
+      -0.10918124665486248,
+      2.6804522807453187e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:30:32",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000178.hdf5": {
+   "key": [
+    853770,
+    1796657449.103982
+   ],
+   "audit": {
+    "file": "episode_000178.hdf5",
+    "num_steps": 527,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     527
+    ],
+    "stage_times": [
+     8.32,
+     9.5
+    ],
+    "operator_runs": [
+     [
+      0,
+      527
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 209,
+      "stop": 421,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 416,
+      "stop": 417,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 475,
+      "stop": 476,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.583717256228972,
+      0.2891090750617765,
+      9.287371254627313e-10
+     ],
+     "red_cup": [
+      0.6169922547937351,
+      0.12435641972077527,
+      1.337391011383394e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:30:48",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000179.hdf5": {
+   "key": [
+    946841,
+    1796657468.1135192
+   ],
+   "audit": {
+    "file": "episode_000179.hdf5",
+    "num_steps": 607,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02471169686985175,
+    "active": [
+     15,
+     607
+    ],
+    "stage_times": [
+     10.22,
+     11.1
+    ],
+    "operator_runs": [
+     [
+      0,
+      607
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 268,
+      "stop": 272,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 273,
+      "stop": 509,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 511,
+      "stop": 512,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 555,
+      "stop": 556,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4977430951391358,
+      -0.06202205036469328,
+      1.7386572962282897e-09
+     ],
+     "red_cup": [
+      0.48764860251175174,
+      0.250349850979275,
+      1.7409368798997763e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:31:07",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000180.hdf5": {
+   "key": [
+    876063,
+    1796657484.1864254
+   ],
+   "audit": {
+    "file": "episode_000180.hdf5",
+    "num_steps": 544,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03125,
+    "active": [
+     17,
+     544
+    ],
+    "stage_times": [
+     8.24,
+     9.84
+    ],
+    "operator_runs": [
+     [
+      0,
+      544
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 245,
+      "stop": 251,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 252,
+      "stop": 391,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 392,
+      "stop": 418,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 412,
+      "stop": 413,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 492,
+      "stop": 493,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.45681739307379915,
+      0.01209186313961377,
+      9.270606350917332e-10
+     ],
+     "red_cup": [
+      0.5268297312183103,
+      -0.06678804737950632,
+      1.4723540126231534e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:31:23",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000181.hdf5": {
+   "key": [
+    707795,
+    1796658003.1398857
+   ],
+   "audit": {
+    "file": "episode_000181.hdf5",
+    "num_steps": 384,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0234375,
+    "active": [
+     9,
+     384
+    ],
+    "stage_times": [
+     6.48,
+     7.26
+    ],
+    "operator_runs": [
+     [
+      0,
+      384
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 164,
+      "stop": 305,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 324,
+      "stop": 325,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 363,
+      "stop": 364,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6052059526069667,
+      0.18118841181845993,
+      2.149074688281829e-09
+     ],
+     "red_cup": [
+      0.46250112313665037,
+      -0.1480494099482719,
+      2.6824625350363993e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:40:01",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000182.hdf5": {
+   "key": [
+    565315,
+    1796658035.0981643
+   ],
+   "audit": {
+    "file": "episode_000182.hdf5",
+    "num_steps": 288,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.06597222222222221,
+    "active": [
+     19,
+     288
+    ],
+    "stage_times": [
+     4.42,
+     5.32
+    ],
+    "operator_runs": [
+     [
+      0,
+      288
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 92,
+      "stop": 212,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 221,
+      "stop": 222,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 266,
+      "stop": 267,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5615896249548677,
+      0.08804695044555923,
+      -2.0797176277825837e-27
+     ],
+     "red_cup": [
+      0.6076266709085936,
+      -0.018157274622972876,
+      3.30636565178139e-28
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:40:32",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000183.hdf5": {
+   "key": [
+    625929,
+    1796658076.8271823
+   ],
+   "audit": {
+    "file": "episode_000183.hdf5",
+    "num_steps": 330,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.036363636363636376,
+    "active": [
+     12,
+     330
+    ],
+    "stage_times": [
+     5.66,
+     6.2
+    ],
+    "operator_runs": [
+     [
+      0,
+      330
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 174,
+      "stop": 272,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 273,
+      "stop": 274,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 283,
+      "stop": 284,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 310,
+      "stop": 311,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6100035053349712,
+      -0.15385982460876974,
+      7.063211748283987e-10
+     ],
+     "red_cup": [
+      0.6389463948723193,
+      -0.2667509529040032,
+      4.812774286592459e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:41:14",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000184.hdf5": {
+   "key": [
+    720455,
+    1796658169.6026323
+   ],
+   "audit": {
+    "file": "episode_000184.hdf5",
+    "num_steps": 393,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.020356234096692072,
+    "active": [
+     8,
+     393
+    ],
+    "stage_times": [
+     6.72,
+     7.46
+    ],
+    "operator_runs": [
+     [
+      0,
+      393
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 177,
+      "stop": 329,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 336,
+      "stop": 337,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 373,
+      "stop": 374,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5280775750439928,
+      0.02689365505631991,
+      4.007971094801738e-10
+     ],
+     "red_cup": [
+      0.6275494397207971,
+      0.11889171317318156,
+      9.609256469277182e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:42:46",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000185.hdf5": {
+   "key": [
+    632340,
+    1796658224.102358
+   ],
+   "audit": {
+    "file": "episode_000185.hdf5",
+    "num_steps": 333,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.027027027027026973,
+    "active": [
+     9,
+     333
+    ],
+    "stage_times": [
+     5.48,
+     6.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      333
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 121,
+      "stop": 270,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 274,
+      "stop": 275,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 312,
+      "stop": 313,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4664286391249055,
+      0.22089644102371517,
+      4.898740546172819e-10
+     ],
+     "red_cup": [
+      0.6208191678481374,
+      -0.290130572205823,
+      1.3284966243376935e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:43:41",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000186.hdf5": {
+   "key": [
+    576018,
+    1796658263.402672
+   ],
+   "audit": {
+    "file": "episode_000186.hdf5",
+    "num_steps": 295,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.037288135593220306,
+    "active": [
+     11,
+     295
+    ],
+    "stage_times": [
+     4.68,
+     5.5
+    ],
+    "operator_runs": [
+     [
+      0,
+      295
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 83,
+      "stop": 227,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 234,
+      "stop": 235,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 275,
+      "stop": 276,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5795094486483319,
+      0.19833366945404582,
+      3.1564214932843255e-10
+     ],
+     "red_cup": [
+      0.5355390957914944,
+      -0.05990825957036917,
+      4.678746387299145e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:44:20",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000187.hdf5": {
+   "key": [
+    630045,
+    1796658299.9554546
+   ],
+   "audit": {
+    "file": "episode_000187.hdf5",
+    "num_steps": 331,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.01812688821752262,
+    "active": [
+     6,
+     331
+    ],
+    "stage_times": [
+     5.94,
+     6.18
+    ],
+    "operator_runs": [
+     [
+      0,
+      331
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 85,
+      "stop": 255,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 297,
+      "stop": 298,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 309,
+      "stop": 310,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5292832837110638,
+      -0.26392008625673785,
+      5.156311266683548e-10
+     ],
+     "red_cup": [
+      0.5595267389813227,
+      0.07158419707043619,
+      7.629292340606291e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:44:57",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000188.hdf5": {
+   "key": [
+    583874,
+    1796658331.5174463
+   ],
+   "audit": {
+    "file": "episode_000188.hdf5",
+    "num_steps": 300,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     300
+    ],
+    "stage_times": [
+     4.66,
+     5.56
+    ],
+    "operator_runs": [
+     [
+      0,
+      300
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 91,
+      "stop": 111,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 112,
+      "stop": 232,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 233,
+      "stop": 234,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 278,
+      "stop": 279,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5329531422040125,
+      0.05270374155944519,
+      2.9078598591119196e-10
+     ],
+     "red_cup": [
+      0.559976265773366,
+      -0.048997919473914374,
+      1.0737012326096054e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:45:29",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000189.hdf5": {
+   "key": [
+    511233,
+    1796658361.795709
+   ],
+   "audit": {
+    "file": "episode_000189.hdf5",
+    "num_steps": 252,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.023809523809523836,
+    "active": [
+     6,
+     252
+    ],
+    "stage_times": [
+     3.86,
+     4.62
+    ],
+    "operator_runs": [
+     [
+      0,
+      252
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 87,
+      "stop": 180,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 193,
+      "stop": 194,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 231,
+      "stop": 232,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5658620528598185,
+      0.2603701920232574,
+      9.179277683496275e-11
+     ],
+     "red_cup": [
+      0.45350845878444546,
+      0.06678191005999587,
+      7.597522393950773e-28
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:45:58",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000190.hdf5": {
+   "key": [
+    481591,
+    1796658389.8169417
+   ],
+   "audit": {
+    "file": "episode_000190.hdf5",
+    "num_steps": 232,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.017241379310344862,
+    "active": [
+     4,
+     232
+    ],
+    "stage_times": [
+     3.18,
+     4.24
+    ],
+    "operator_runs": [
+     [
+      0,
+      232
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 63,
+      "stop": 158,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 159,
+      "stop": 160,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 212,
+      "stop": 213,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.45759977385610606,
+      -0.11143245400339898,
+      8.180662358727131e-11
+     ],
+     "red_cup": [
+      0.5719797696224906,
+      0.005650643471471084,
+      3.7777559600173354e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:46:27",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000191.hdf5": {
+   "key": [
+    670522,
+    1796658434.2018073
+   ],
+   "audit": {
+    "file": "episode_000191.hdf5",
+    "num_steps": 359,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03899721448467963,
+    "active": [
+     14,
+     359
+    ],
+    "stage_times": [
+     5.96,
+     6.76
+    ],
+    "operator_runs": [
+     [
+      0,
+      359
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 164,
+      "stop": 297,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 298,
+      "stop": 299,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 299,
+      "stop": 300,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 338,
+      "stop": 339,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6199383580908843,
+      0.14130523196257155,
+      8.359782001099522e-11
+     ],
+     "red_cup": [
+      0.4594855819867494,
+      -0.12848961110626927,
+      3.0249517806059536e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:47:11",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000192.hdf5": {
+   "key": [
+    864559,
+    1796658564.5073338
+   ],
+   "audit": {
+    "file": "episode_000192.hdf5",
+    "num_steps": 536,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03731343283582089,
+    "active": [
+     20,
+     536
+    ],
+    "stage_times": [
+     8.66,
+     9.68
+    ],
+    "operator_runs": [
+     [
+      0,
+      536
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 231,
+      "stop": 423,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 433,
+      "stop": 434,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 484,
+      "stop": 485,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.48510286292072996,
+      -0.19812558302941402,
+      1.766917350465978e-09
+     ],
+     "red_cup": [
+      0.4715993121792372,
+      -0.012114561640491248,
+      2.7746854877175204e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:49:24",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000193.hdf5": {
+   "key": [
+    1004710,
+    1796658582.3140926
+   ],
+   "audit": {
+    "file": "episode_000193.hdf5",
+    "num_steps": 652,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     652
+    ],
+    "stage_times": [
+     10.82,
+     12.0
+    ],
+    "operator_runs": [
+     [
+      0,
+      652
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 292,
+      "stop": 536,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 541,
+      "stop": 542,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 600,
+      "stop": 601,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5094597552258424,
+      0.13901701284456713,
+      9.904090022087052e-10
+     ],
+     "red_cup": [
+      0.5961469829546706,
+      -0.19881099529911703,
+      1.0383560733933283e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:49:41",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000194.hdf5": {
+   "key": [
+    1027350,
+    1796658601.3341472
+   ],
+   "audit": {
+    "file": "episode_000194.hdf5",
+    "num_steps": 670,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.023880597014925398,
+    "active": [
+     16,
+     670
+    ],
+    "stage_times": [
+     11.3,
+     12.38
+    ],
+    "operator_runs": [
+     [
+      0,
+      670
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 316,
+      "stop": 543,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 565,
+      "stop": 566,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 619,
+      "stop": 620,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4768913975274892,
+      0.2096470077425581,
+      9.399861787680645e-10
+     ],
+     "red_cup": [
+      0.6132591823614774,
+      0.27578126610137466,
+      1.2301176036643085e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:50:01",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000195.hdf5": {
+   "key": [
+    868772,
+    1796658618.370827
+   ],
+   "audit": {
+    "file": "episode_000195.hdf5",
+    "num_steps": 537,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.04469273743016755,
+    "active": [
+     20,
+     533
+    ],
+    "stage_times": [
+     8.52,
+     9.7
+    ],
+    "operator_runs": [
+     [
+      0,
+      537
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 200,
+      "stop": 411,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 426,
+      "stop": 427,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 485,
+      "stop": 486,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.46231235088318196,
+      -0.08875066440559316,
+      1.0489322103437187e-09
+     ],
+     "red_cup": [
+      0.5493504371979778,
+      0.003923858030244747,
+      1.4506883735692712e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:50:18",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000196.hdf5": {
+   "key": [
+    975987,
+    1796658637.6008036
+   ],
+   "audit": {
+    "file": "episode_000196.hdf5",
+    "num_steps": 633,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03001579778830965,
+    "active": [
+     19,
+     633
+    ],
+    "stage_times": [
+     10.68,
+     11.62
+    ],
+    "operator_runs": [
+     [
+      0,
+      633
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 294,
+      "stop": 521,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 523,
+      "stop": 524,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 534,
+      "stop": 535,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 581,
+      "stop": 582,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5534547806019559,
+      -0.2863563327468674,
+      -2.8710320021698796e-27
+     ],
+     "red_cup": [
+      0.5148073194842704,
+      -0.12221165702342253,
+      1.4712277548832442e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:50:37",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000197.hdf5": {
+   "key": [
+    1001770,
+    1796658655.6007478
+   ],
+   "audit": {
+    "file": "episode_000197.hdf5",
+    "num_steps": 651,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03686635944700456,
+    "active": [
+     18,
+     645
+    ],
+    "stage_times": [
+     10.98,
+     11.98
+    ],
+    "operator_runs": [
+     [
+      0,
+      651
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 328,
+      "stop": 533,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 549,
+      "stop": 550,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 599,
+      "stop": 600,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.610710047717011,
+      -0.013779446007062,
+      1.1939897737501277e-09
+     ],
+     "red_cup": [
+      0.6140084922286073,
+      0.16598579020012677,
+      1.164908821513722e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:50:55",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000198.hdf5": {
+   "key": [
+    1236162,
+    1796658737.1568081
+   ],
+   "audit": {
+    "file": "episode_000198.hdf5",
+    "num_steps": 845,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.017751479289940808,
+    "active": [
+     15,
+     845
+    ],
+    "stage_times": [
+     15.7,
+     15.74
+    ],
+    "operator_runs": [
+     [
+      0,
+      845
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 344,
+      "stop": 688,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 785,
+      "stop": 786,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 787,
+      "stop": 788,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.4918273534919766,
+      -0.227498356166787,
+      5.816312096278421e-10
+     ],
+     "red_cup": [
+      0.6052513558535879,
+      0.13604424515220967,
+      1.2422426478247336e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:52:16",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000199.hdf5": {
+   "key": [
+    1006698,
+    1796658791.1361456
+   ],
+   "audit": {
+    "file": "episode_000199.hdf5",
+    "num_steps": 656,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03353658536585369,
+    "active": [
+     22,
+     656
+    ],
+    "stage_times": [
+     11.16,
+     12.08
+    ],
+    "operator_runs": [
+     [
+      0,
+      656
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 293,
+      "stop": 519,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 558,
+      "stop": 559,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 604,
+      "stop": 605,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6095930184176656,
+      -0.1368566217631861,
+      8.048665962409138e-10
+     ],
+     "red_cup": [
+      0.5659104371657682,
+      0.0657003993310604,
+      2.194861446617784e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:53:10",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000200.hdf5": {
+   "key": [
+    974829,
+    1796658809.7625442
+   ],
+   "audit": {
+    "file": "episode_000200.hdf5",
+    "num_steps": 630,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     630
+    ],
+    "stage_times": [
+     10.4,
+     11.58
+    ],
+    "operator_runs": [
+     [
+      0,
+      630
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 308,
+      "stop": 503,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 520,
+      "stop": 521,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 579,
+      "stop": 580,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6016530292053115,
+      0.09887827802651522,
+      1.4205246314457596e-09
+     ],
+     "red_cup": [
+      0.4626128541703034,
+      0.17682551019179757,
+      7.811783693939727e-10
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:53:29",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000201.hdf5": {
+   "key": [
+    1003662,
+    1796658829.8589017
+   ],
+   "audit": {
+    "file": "episode_000201.hdf5",
+    "num_steps": 654,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.02752293577981646,
+    "active": [
+     18,
+     654
+    ],
+    "stage_times": [
+     10.98,
+     12.04
+    ],
+    "operator_runs": [
+     [
+      0,
+      654
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 323,
+      "stop": 534,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 549,
+      "stop": 550,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 602,
+      "stop": 603,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5447700251542619,
+      0.29590905248475485,
+      7.080838397450407e-10
+     ],
+     "red_cup": [
+      0.5289154449572576,
+      0.16049747263836375,
+      2.3547733754172865e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:53:49",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000202.hdf5": {
+   "key": [
+    881181,
+    1796658867.4316063
+   ],
+   "audit": {
+    "file": "episode_000202.hdf5",
+    "num_steps": 503,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.05168986083499005,
+    "active": [
+     26,
+     503
+    ],
+    "stage_times": [
+     8.0,
+     9.04
+    ],
+    "operator_runs": [
+     [
+      0,
+      503
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 197,
+      "stop": 386,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 400,
+      "stop": 401,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 452,
+      "stop": 453,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5678142944997076,
+      -0.15019274930529036,
+      1.1739170011930307e-09
+     ],
+     "red_cup": [
+      0.595049990553516,
+      -0.02370212195073999,
+      1.364220498232882e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:54:27",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000203.hdf5": {
+   "key": [
+    935419,
+    1796658912.287447
+   ],
+   "audit": {
+    "file": "episode_000203.hdf5",
+    "num_steps": 601,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.03327787021630613,
+    "active": [
+     20,
+     601
+    ],
+    "stage_times": [
+     9.98,
+     10.98
+    ],
+    "operator_runs": [
+     [
+      0,
+      601
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 261,
+      "stop": 487,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 499,
+      "stop": 500,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 549,
+      "stop": 550,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.5806020742995915,
+      0.06490924171876805,
+      9.349761907309113e-10
+     ],
+     "red_cup": [
+      0.5020673772683005,
+      -0.05920832686170721,
+      1.7208554782338336e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:55:12",
+     "source": "teleop"
+    }
+   }
+  },
+  "episode_000204.hdf5": {
+   "key": [
+    992270,
+    1796658937.5502837
+   ],
+   "audit": {
+    "file": "episode_000204.hdf5",
+    "num_steps": 643,
+    "fps": 50,
+    "success": true,
+    "contact_frac": {
+     "link_table": 0.0,
+     "arm_arm": 0.0,
+     "tip_table": 0.0
+    },
+    "contact_events": {
+     "link_table": 0,
+     "arm_arm": 0,
+     "tip_table": 0
+    },
+    "idle_frac": 0.0,
+    "active": [
+     0,
+     643
+    ],
+    "stage_times": [
+     11.0,
+     11.84
+    ],
+    "operator_runs": [
+     [
+      0,
+      643
+     ]
+    ],
+    "contact_runs": {
+     "link_table": [],
+     "arm_arm": [],
+     "tip_table": []
+    },
+    "safety_events": 0,
+    "phases": [
+     {
+      "start": 287,
+      "stop": 532,
+      "label": "arm: hold red_cup",
+      "kind": "hold"
+     },
+     {
+      "start": 550,
+      "stop": 551,
+      "label": "red_in_green",
+      "kind": "stage"
+     },
+     {
+      "start": 592,
+      "stop": 593,
+      "label": "retreat",
+      "kind": "stage"
+     }
+    ],
+    "start_poses": {
+     "green_cup": [
+      0.6312038651508332,
+      -0.07907040322363643,
+      1.4932308984315248e-09
+     ],
+     "red_cup": [
+      0.4907861627697446,
+      0.2575055998236318,
+      1.8148440129404395e-09
+     ]
+    },
+    "info": {
+     "task": "stack_cups",
+     "task_version": "67944bda51fd8201",
+     "operator": "operator",
+     "session": "",
+     "created_at": "2026-12-07T10:55:37",
      "source": "teleop"
     }
    }

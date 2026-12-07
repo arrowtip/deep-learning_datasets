@@ -498,5 +498,530 @@
   "tags": [
    "wide-grasp"
   ]
+ },
+ "episode_000100.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000101.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000102.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000103.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000104.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000105.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000106.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000107.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000108.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000109.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000110.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000111.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000112.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000113.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000114.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000115.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000116.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000117.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000118.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000119.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000120.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000121.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000122.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000123.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000124.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000125.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000126.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000127.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000128.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000129.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000130.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000131.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000132.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000133.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000134.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000135.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000136.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000137.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000138.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000139.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000140.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000141.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000142.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000143.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000144.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000145.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000146.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000147.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000148.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000149.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000150.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000151.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000152.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000153.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000154.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000155.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000156.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000157.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000158.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000159.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000160.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000161.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000162.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000163.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000164.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000165.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000166.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000167.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000168.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000169.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000170.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000171.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000172.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000173.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000174.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000175.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000176.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000177.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000178.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000179.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000180.hdf5": {
+  "tags": [
+   "narrow-grasp"
+  ]
+ },
+ "episode_000181.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000182.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000183.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000184.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000185.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000186.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000187.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000188.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000189.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000190.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000191.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000192.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000193.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000194.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000195.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000196.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000197.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000198.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000199.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000200.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000201.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000202.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000203.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
+ },
+ "episode_000204.hdf5": {
+  "tags": [
+   "wide-grasp"
+  ]
  }
 }
